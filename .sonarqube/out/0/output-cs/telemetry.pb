@@ -1,0 +1,1 @@
+kRUC:\Users\Esteban\Downloads\LaMalaCalculadora\LaMalaCalculadora\BadCalc_VeryBad.csproj¢net7.0òCSharp11

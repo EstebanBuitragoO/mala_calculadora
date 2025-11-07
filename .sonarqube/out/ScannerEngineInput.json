@@ -1,0 +1,96 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.0"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1762479964000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "calculadora-mala"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora"
+    },
+    {
+      "key": "sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "3062C6C9-B8CC-5B59-11E3-A917E5BA3D45"
+    },
+    {
+      "key": "3062C6C9-B8CC-5B59-11E3-A917E5BA3D45.sonar.projectKey",
+      "value": "calculadora-mala:3062C6C9-B8CC-5B59-11E3-A917E5BA3D45"
+    },
+    {
+      "key": "3062C6C9-B8CC-5B59-11E3-A917E5BA3D45.sonar.projectName",
+      "value": "BadCalc_VeryBad"
+    },
+    {
+      "key": "3062C6C9-B8CC-5B59-11E3-A917E5BA3D45.sonar.projectBaseDir",
+      "value": "C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora"
+    },
+    {
+      "key": "3062C6C9-B8CC-5B59-11E3-A917E5BA3D45.sonar.working.directory",
+      "value": "C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "3062C6C9-B8CC-5B59-11E3-A917E5BA3D45.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "3062C6C9-B8CC-5B59-11E3-A917E5BA3D45.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "3062C6C9-B8CC-5B59-11E3-A917E5BA3D45.sonar.sources",
+      "value": "C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\Program.cs,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\AUTO_PROMPT.txt,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\CLAUDE.md,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\ad_hoc_rules.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\analyses.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\branches.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\components.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\events.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\issues.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\issues_changelog.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\lines_hashes.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\links.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\live_measures.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\measures.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\metadata.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\metrics.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\new_code_periods.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\plugins.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\rules.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\isues\\settings.pb,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\README.md,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\sonarqube-issues-new.json,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\sonarqube-issues.json,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\.claude\\settings.local.json,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\obj\\BadCalc_VeryBad.csproj.nuget.dgspec.json,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\obj\\project.assets.json,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\.vs\\BadCalc_VeryBad\\v17\\DocumentLayout.json,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\bin\\Debug\\net7.0\\BadCalc_VeryBad.deps.json,C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\bin\\Debug\\net7.0\\BadCalc_VeryBad.runtimeconfig.json"
+    },
+    {
+      "key": "3062C6C9-B8CC-5B59-11E3-A917E5BA3D45.sonar.cs.analyzer.projectOutPaths",
+      "value": "C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "3062C6C9-B8CC-5B59-11E3-A917E5BA3D45.sonar.cs.roslyn.reportFilePaths",
+      "value": "C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "3062C6C9-B8CC-5B59-11E3-A917E5BA3D45.sonar.cs.scanner.telemetry",
+      "value": "C:\\Users\\Esteban\\Downloads\\LaMalaCalculadora\\LaMalaCalculadora\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}
